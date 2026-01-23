@@ -389,7 +389,7 @@ Usuario         Git             Repositorio
 
 ### RNF-006: Integridad de Datos
 **Categoría:** Fiabilidad  
-**Descripción:** El sistema debe garantizar la integridad de los commits mediante checksums SHA-1/SHA-256.  
+**Descripción:** El sistema debe garantizar la integridad de los commits mediante checksums criptográficos (SHA-256 para repositorios nuevos, con soporte legacy para SHA-1).  
 **Métrica:** 100% de commits verificables  
 **Prioridad:** Crítica
 
